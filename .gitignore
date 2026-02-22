@@ -1,0 +1,12 @@
+node_modules
+.env
+.env.*
+dist
+build
+.cache
+coverage
+artifacts
+.cache
+hardhat-cache
+# OS
+.DS_Store

@@ -1,0 +1,67 @@
+:root {
+  font-family: "Press Start 2P", system-ui, -apple-system, BlinkMacSystemFont;
+  background-color: #0c0f10;
+  color: #f4f4f4;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+header {
+  text-align: center;
+}
+
+main {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.game-canvas {
+  border: 6px solid #2c2f36;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+  image-rendering: pixelated;
+}
+
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 260px;
+}
+
+.panel {
+  background: #1d1f27;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: capitalize;
+}
+
+.legend-swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
